@@ -1,9 +1,9 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Olho Cidadão | Fiscalização Ativa e Transparência Municipal</title>
+    <title>Olho Cidadão | Fiscalização Ativa e Transparência Municipal — Teresópolis (RJ)</title>
     <!-- Tailwind CSS via CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Tipografia Inter via Google Fonts -->
@@ -41,7 +41,6 @@
 </head>
 <body class="bg-surface text-slate-800 font-sans antialiased selection:bg-emerald selection:text-white overflow-x-hidden">
 
-
     <!-- ==================== 1. CABEÇALHO FIXO ==================== -->
     <header class="sticky top-0 z-40 bg-navy/95 backdrop-blur-md text-white shadow-lg border-b border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -69,24 +68,23 @@
                             Olho <span class="text-emerald">Cidadão</span>
                         </span>
                         <span class="block text-[11px] font-medium text-slate-300 tracking-wider uppercase mt-1">
-                            Controle Social Municipal
+                            Controle Social • Teresópolis - RJ
                         </span>
                     </div>
                 </a>
-
 
                 <!-- Navegação Desktop -->
                 <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium">
                     <a href="#eixos" class="text-slate-200 hover:text-emerald transition-colors py-2">Eixos de Fiscalização</a>
                     <a href="#formulario" class="text-slate-200 hover:text-emerald transition-colors py-2">Registrar Demanda</a>
                     <a href="#canais" class="text-slate-200 hover:text-emerald transition-colors py-2">Canais Oficiais</a>
-                    <button<button style="display: none;" ...
-type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-2 text-xs font-semibold text-slate-300 hover:text-amber bg-white/5 hover:bg-white/10 border border-white/10 px-3.5 py-2 rounded-xl transition">
-                        <span id="headerStatusDot" class="w-2 h-2 rounded-full bg-amber"></span>
-                        Configurar Drive + E-mail
-                    </button>
+                    <a href="https://www.facebook.com/share/19raKNph4v/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/15 px-4 py-2 rounded-xl transition">
+                        <svg class="w-4 h-4 text-emerald" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+                        </svg>
+                        Facebook
+                    </a>
                 </nav>
-
 
                 <!-- Botão Menu Mobile -->
                 <button id="mobileMenuBtn" type="button" aria-label="Abrir Menu de Navegação" class="lg:hidden p-3 rounded-xl text-slate-200 hover:bg-navy-light focus:outline-none">
@@ -97,19 +95,19 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
             </div>
         </div>
 
-
         <!-- Menu Mobile Expansível -->
         <div id="mobileMenu" class="hidden lg:hidden bg-navy-dark border-t border-white/10 px-4 pt-3 pb-5 space-y-2">
             <a href="#eixos" class="block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-navy-light">Eixos de Fiscalização</a>
             <a href="#formulario" class="block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-navy-light">Registrar Demanda</a>
             <a href="#canais" class="block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-navy-light">Canais Oficiais</a>
-            <button type="button" onclick="toggleConfigModal(); document.getElementById('mobileMenu').classList.add('hidden');" class="w-full text-left px-4 py-3 rounded-xl text-base font-semibold text-amber hover:bg-navy-light flex items-center gap-2">
-                <span class="w-2 h-2 rounded-full bg-amber"></span>
-                Configurar Drive + E-mail
-            </button>
+            <a href="https://www.facebook.com/share/19raKNph4v/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 px-4 py-3 rounded-xl text-base font-semibold text-emerald hover:bg-navy-light">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+                </svg>
+                Facebook
+            </a>
         </div>
     </header>
-
 
     <!-- ==================== 2. HERO / MISSÃO CONSTITUCIONAL ==================== -->
     <section id="topo" class="relative overflow-hidden bg-gradient-to-br from-navy via-navy to-navy-light text-white pt-14 pb-20 sm:pt-20 sm:pb-28">
@@ -125,7 +123,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
             </svg>
         </div>
 
-
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-12 gap-10 items-center">
                 <div class="lg:col-span-7 space-y-6">
@@ -134,16 +131,13 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                         Constituição Federal • Art. 1º Parágrafo Único, Art. 5º e Art. 37
                     </div>
 
-
                     <h1 class="text-3xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight leading-tight">
                         Fiscalização Ativa e <span class="text-emerald">Transparência Municipal</span>
                     </h1>
 
-
                     <p class="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl border-l-4 border-emerald pl-4 bg-white/5 py-3.5 pr-4 rounded-r-xl">
                         Todo poder emana do povo. A Constituição garante a cada cidadão o direito e o dever de exercer o <strong>controle social</strong> sobre a gestão pública e a representação política. O <strong>Olho Cidadão</strong> transforma relatos e evidências do dia a dia em cobrança organizada por serviços eficientes e uso responsável do dinheiro público.
                     </p>
-
 
                     <div class="flex flex-col sm:flex-row gap-4 pt-2">
                         <a href="#formulario" class="inline-flex items-center justify-center gap-2.5 bg-emerald hover:bg-emerald-dark text-navy font-bold px-7 py-4 rounded-xl shadow-lg shadow-emerald/20 transition-all text-base">
@@ -158,7 +152,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                     </div>
                 </div>
 
-
                 <!-- Cartão de Pilares do Controle Social -->
                 <div class="lg:col-span-5">
                     <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-8 shadow-2xl space-y-5">
@@ -166,7 +159,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                             <h2 class="text-lg font-bold text-white">Como Funciona a Fiscalização</h2>
                             <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-emerald/20 text-emerald">100% Cívico</span>
                         </div>
-
 
                         <div class="space-y-4">
                             <div class="flex items-start gap-3.5">
@@ -177,7 +169,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                                 </div>
                             </div>
 
-
                             <div class="flex items-start gap-3.5">
                                 <div class="w-9 h-9 rounded-xl bg-amber/20 text-amber flex items-center justify-center font-bold shrink-0">2</div>
                                 <div>
@@ -185,7 +176,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                                     <p class="text-xs sm:text-sm text-slate-300 mt-0.5">Você pode optar pelo anonimato total. O registro gera protocolo e dossiê organizado.</p>
                                 </div>
                             </div>
-
 
                             <div class="flex items-start gap-3.5">
                                 <div class="w-9 h-9 rounded-xl bg-sky-400/20 text-sky-300 flex items-center justify-center font-bold shrink-0">3</div>
@@ -201,7 +191,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
         </div>
     </section>
 
-
     <!-- ==================== 3. EIXOS DE FISCALIZAÇÃO ==================== -->
     <section id="eixos" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
@@ -215,7 +204,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                 Toque em qualquer card abaixo para pré-selecionar a categoria no formulário e iniciar seu registro agora mesmo.
             </p>
         </div>
-
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             <!-- Eixo 1: Infraestrutura & Ruas -->
@@ -237,7 +225,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                 </div>
             </button>
 
-
             <!-- Eixo 2: Saúde Pública -->
             <button type="button" onclick="selecionarEixo('Saúde Pública')" class="text-left group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-emerald transition-all flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-emerald">
                 <div>
@@ -256,7 +243,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                     <span>&rarr;</span>
                 </div>
             </button>
-
 
             <!-- Eixo 3: Transporte Público -->
             <button type="button" onclick="selecionarEixo('Transporte Público')" class="text-left group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-emerald transition-all flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-emerald">
@@ -277,7 +263,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                 </div>
             </button>
 
-
             <!-- Eixo 4: Contratos & Equipamentos -->
             <button type="button" onclick="selecionarEixo('Contratos & Equipamentos')" class="text-left group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-amber transition-all flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-amber">
                 <div>
@@ -297,7 +282,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                 </div>
             </button>
 
-
             <!-- Eixo 5: Eventos & Decoração -->
             <button type="button" onclick="selecionarEixo('Eventos & Decoração')" class="text-left group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-amber transition-all flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-amber">
                 <div>
@@ -316,7 +300,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                     <span>&rarr;</span>
                 </div>
             </button>
-
 
             <!-- Eixo 6: Portais de Transparência -->
             <button type="button" onclick="selecionarEixo('Portais de Transparência')" class="text-left group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-emerald transition-all flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-emerald">
@@ -339,46 +322,19 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
         </div>
     </section>
 
-
     <!-- ==================== 4. FORMULÁRIO DE ENVIO DE DEMANDAS ==================== -->
     <section id="formulario" class="py-16 sm:py-24 bg-slate-100 border-y border-slate-200">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-white rounded-3xl shadow-xl border border-slate-200/90 overflow-hidden">
-                <!-- Cabeçalho do Formulário -->
-                <div class="bg-navy px-6 py-8 sm:px-10 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                    <div>
-                        <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald mb-1.5">
-                            <span id="formStatusDot" class="w-2 h-2 rounded-full bg-amber"></span>
-                            <span id="formStatusLabel">Canal Cidadão • Pasta DENÚNCIAS</span>
-                        </div>
-                        <h2 class="text-2xl sm:text-3xl font-extrabold">Registrar Demanda</h2>
-                        <p class="text-slate-300 text-sm mt-1">Envie sua denúncia, cobrança ou sugestão com fotos e gere seu protocolo imediatamente.</p>
+                <!-- Cabeçalho Público do Formulário -->
+                <div class="bg-navy px-6 py-8 sm:px-10 text-white">
+                    <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald mb-1.5">
+                        <span class="w-2 h-2 rounded-full bg-emerald animate-pulse"></span>
+                        <span>Canal Ativo • Envio Seguro e Sigiloso</span>
                     </div>
-
-
-                    <button type="button" onclick="toggleConfigModal()" class="self-start sm:self-center inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-semibold text-slate-200 border border-white/15 transition shrink-0">
-                        <svg class="w-4 h-4 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
-                        </svg>
-                        Configurar Drive + E-mail
-                    </button>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold">Registrar Demanda</h2>
+                    <p class="text-slate-300 text-sm mt-1">Envie sua denúncia, cobrança ou sugestão com fotos e gere seu protocolo imediatamente.</p>
                 </div>
-
-
-                <!-- Faixa discreta de alerta quando URL ainda não configurada -->
-                <div id="demoModeBanner" class="bg-amber/15 border-b border-amber/30 px-6 py-3.5 sm:px-10 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-navy">
-                    <div class="flex items-center gap-2">
-                        <svg class="w-4 h-4 text-amber-dark shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                        </svg>
-                        <span><strong>Modo Demonstração:</strong> Conecte a URL <code>/exec</code> do Google Apps Script para ativar o envio direto à pasta <strong>DENÚNCIAS</strong> e alertas em <strong>cidadaoolho26@gmail.com</strong>.</span>
-                    </div>
-                    <button type="button" onclick="toggleConfigModal()" class="font-bold text-amber-dark underline hover:text-navy shrink-0 text-left">
-                        Configurar agora &rarr;
-                    </button>
-                </div>
-
 
                 <!-- Formulário Principal -->
                 <form id="demandaForm" class="p-6 sm:p-10 space-y-6">
@@ -394,7 +350,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                                 <option value="Sugestão">Sugestão</option>
                             </select>
                         </div>
-
 
                         <div>
                             <label for="categoria" class="block text-sm font-bold text-navy mb-2">
@@ -412,24 +367,21 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                         </div>
                     </div>
 
-
                     <!-- Bairro, Rua/Referência e Data -->
                     <div class="grid grid-cols-1 sm:grid-cols-12 gap-6">
                         <div class="sm:col-span-4">
                             <label for="bairro" class="block text-sm font-bold text-navy mb-2">
                                 Bairro *
                             </label>
-                            <input type="text" id="bairro" required placeholder="Ex: Centro" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-800 focus:border-emerald focus:bg-white focus:ring-2 focus:ring-emerald/20 focus:outline-none transition">
+                            <input type="text" id="bairro" required placeholder="Ex: Várzea, Alto, Barra do Imbuí" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-800 focus:border-emerald focus:bg-white focus:ring-2 focus:ring-emerald/20 focus:outline-none transition">
                         </div>
-
 
                         <div class="sm:col-span-5">
                             <label for="ruaReferencia" class="block text-sm font-bold text-navy mb-2">
                                 Rua / Ponto de Referência *
                             </label>
-                            <input type="text" id="ruaReferencia" required placeholder="Ex: Av. Principal, nº 320 (próximo à UBS)" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-800 focus:border-emerald focus:bg-white focus:ring-2 focus:ring-emerald/20 focus:outline-none transition">
+                            <input type="text" id="ruaReferencia" required placeholder="Ex: Av. Lúcio Meira, nº 320 (próximo à UPA)" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-800 focus:border-emerald focus:bg-white focus:ring-2 focus:ring-emerald/20 focus:outline-none transition">
                         </div>
-
 
                         <div class="sm:col-span-3">
                             <label for="dataOcorrido" class="block text-sm font-bold text-navy mb-2">
@@ -439,7 +391,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                         </div>
                     </div>
 
-
                     <!-- Relato Detalhado -->
                     <div>
                         <label for="relato" class="block text-sm font-bold text-navy mb-2">
@@ -447,7 +398,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                         </label>
                         <textarea id="relato" rows="4" required placeholder="Descreva os fatos de forma clara e objetiva (horário, linha de ônibus, situação encontrada, número de contrato ou serviço afetado)..." class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-800 focus:border-emerald focus:bg-white focus:ring-2 focus:ring-emerald/20 focus:outline-none transition"></textarea>
                     </div>
-
 
                     <!-- Upload de Múltiplas Fotos (Drag & Drop + Compressão Canvas 1280px JPEG 0.8) -->
                     <div>
@@ -457,7 +407,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                             </label>
                             <span class="text-xs text-slate-500">Otimização automática para envio rápido</span>
                         </div>
-
 
                         <div id="dropZone" class="border-2 border-dashed border-slate-300 hover:border-emerald rounded-2xl p-6 text-center bg-slate-50 hover:bg-emerald/5 transition-colors cursor-pointer">
                             <input type="file" id="fotosInput" multiple accept="image/*" class="hidden">
@@ -474,11 +423,9 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                             </p>
                         </div>
 
-
                         <!-- Grid de Miniaturas -->
                         <div id="previewGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-4 hidden"></div>
                     </div>
-
 
                     <!-- Toggle Anonimato + Identificação -->
                     <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200/90 space-y-4">
@@ -487,7 +434,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                                 <h3 class="text-sm font-bold text-navy">Privacidade e Identificação</h3>
                                 <p class="text-xs text-slate-500">Ative o botão ao lado para enviar sem informar seu nome ou contato.</p>
                             </div>
-
 
                             <!-- Toggle Switch Estilizado -->
                             <label class="inline-flex items-center gap-3 cursor-pointer select-none">
@@ -499,7 +445,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                                 <span class="text-xs font-bold text-navy">Enviar de forma anônima</span>
                             </label>
                         </div>
-
 
                         <!-- Campos de Nome e Contato (ocultos quando anônimo estiver ativo) -->
                         <div id="identificacaoWrapper" class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
@@ -513,11 +458,10 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                                 <label for="cidadaoContato" class="block text-xs font-semibold text-slate-600 mb-1">
                                     Telefone / WhatsApp / E-mail (Opcional)
                                 </label>
-                                <input type="text" id="cidadaoContato" placeholder="(00) 90000-0000 ou seu@email.com" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-800 focus:border-emerald focus:outline-none">
+                                <input type="text" id="cidadaoContato" placeholder="(21) 90000-0000 ou seu@email.com" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-800 focus:border-emerald focus:outline-none">
                             </div>
                         </div>
                     </div>
-
 
                     <!-- Indicador de Progresso de Envio -->
                     <div id="progressContainer" class="hidden space-y-2 bg-navy/5 p-4 rounded-2xl border border-navy/10">
@@ -530,7 +474,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                         </div>
                     </div>
 
-
                     <!-- Botão de Envio -->
                     <button type="submit" id="submitBtn" class="w-full bg-navy hover:bg-navy-light text-white font-bold py-4 px-6 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2.5 text-base">
                         <svg class="w-5 h-5 text-emerald" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -539,7 +482,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                         Enviar Demanda e Gerar Protocolo
                     </button>
                 </form>
-
 
                 <!-- Cartão de Confirmação Pós-Envio -->
                 <div id="confirmacaoCard" class="hidden p-6 sm:p-10 bg-emerald/5 border-t border-emerald/20 space-y-6">
@@ -551,24 +493,18 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                                 </svg>
                             </div>
                             <div>
-                                <h3 id="confirmacaoTitulo" class="text-xl font-extrabold text-navy">Demanda Registrada com Sucesso!</h3>
-                                <p id="confirmacaoStatus" class="text-xs sm:text-sm text-slate-600 mt-0.5"></p>
+                                <h3 class="text-xl font-extrabold text-navy">Demanda Enviada com Sucesso!</h3>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-0.5 leading-relaxed">
+                                    Registro enviado com sucesso à equipe do Olho Cidadão. Guarde seu protocolo e, se desejar, copie o dossiê abaixo para protocolar também nos órgãos oficiais.
+                                </p>
                             </div>
                         </div>
-
 
                         <div class="bg-white px-4 py-2.5 rounded-xl border border-emerald/30 shadow-sm shrink-0">
                             <span class="block text-[10px] uppercase font-bold text-slate-400">Protocolo Único</span>
                             <span id="protocoloValor" class="text-base font-mono font-extrabold text-navy">OC-2026-0000</span>
                         </div>
                     </div>
-
-
-                    <!-- Aviso exibido apenas quando enviado em Modo Demonstração -->
-                    <div id="avisoDemoPosEnvio" class="hidden bg-amber/15 border border-amber/30 rounded-2xl p-4 text-xs text-navy leading-relaxed">
-                        <strong>Atenção — Modo Demonstração:</strong> A URL <code>/exec</code> do Google Apps Script ainda não foi configurada. Este protocolo foi gerado localmente para testes. Para enviar automaticamente à pasta <strong>DENÚNCIAS</strong> e notificar <strong>cidadaoolho26@gmail.com</strong>, configure o script em <em>Configurar Drive + E-mail</em>.
-                    </div>
-
 
                     <!-- Dossiê Formatado para Ouvidoria / MP -->
                     <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
@@ -578,7 +514,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                         <pre id="dossiePreview" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-slate-700 leading-relaxed"></pre>
                     </div>
 
-
                     <!-- Botões Pós-Envio -->
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         <button type="button" onclick="copiarDossie()" class="bg-navy hover:bg-navy-light text-white font-bold py-3.5 px-5 rounded-xl text-sm flex items-center justify-center gap-2 transition shadow-sm">
@@ -587,7 +522,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                             </svg>
                             Copiar Dossiê para Ouvidoria / MP
                         </button>
-
 
                         <button type="button" onclick="novaDemanda()" class="bg-slate-200 hover:bg-slate-300 text-navy font-bold py-3.5 px-5 rounded-xl text-sm flex items-center justify-center gap-2 transition">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -601,55 +535,55 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
         </div>
     </section>
 
-
-    <!-- ==================== 5. CANAIS OFICIAIS DE CONTROLE DIRETO ==================== -->
+    <!-- ==================== 5. CANAIS OFICIAIS DE CONTROLE DIRETO (TERESÓPOLIS - RJ) ==================== -->
     <section id="canais" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl mb-12">
             <span class="text-xs font-bold uppercase tracking-widest text-amber-dark bg-amber/15 px-3.5 py-1.5 rounded-full">
-                Ação Institucional Direta
+                Ação Institucional Direta • Teresópolis (RJ)
             </span>
             <h2 class="text-2xl sm:text-4xl font-extrabold text-navy mt-3">
                 Canais Oficiais de Controle Direto
             </h2>
             <p class="text-slate-600 mt-3 text-sm sm:text-base">
-                Além de registrar no Olho Cidadão, você pode protocolar sua cobrança diretamente nos órgãos oficiais. Utilize o dossiê copiado do formulário acima para formalizar com agilidade.
+                Além de registrar no Olho Cidadão, você pode protocolar sua cobrança diretamente nos órgãos oficiais de Teresópolis e do Estado do Rio de Janeiro. Utilize o dossiê copiado do formulário acima para formalizar com agilidade.
             </p>
         </div>
 
-
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <!-- Canal 1: Ouvidoria Municipal / Fala.BR -->
+            <!-- Canal 1: Ouvidoria Municipal de Teresópolis / Fala.BR -->
             <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between mb-4">
                         <span class="px-3 py-1 rounded-lg bg-navy text-white text-xs font-bold">1ª Instância Administrativa</span>
-                        <span class="text-xs font-semibold text-emerald-dark">CGU / Municípios</span>
+                        <span class="text-xs font-semibold text-emerald-dark">Teresópolis / CGU</span>
                     </div>
-                    <h3 class="text-xl font-bold text-navy">Ouvidoria Municipal / Plataforma Fala.BR</h3>
+                    <h3 class="text-xl font-bold text-navy">Ouvidoria Municipal de Teresópolis / Fala.BR</h3>
                     <p class="text-slate-600 text-sm mt-2 leading-relaxed">
-                        Registre reclamações sobre zeladoria urbana, iluminação, postos de saúde e transporte diretamente à administração pública, gerando prazo formal para resposta.
+                        Registre reclamações sobre zeladoria urbana, iluminação, postos de saúde e transporte diretamente à Prefeitura de Teresópolis ou pela plataforma nacional Fala.BR.
                     </p>
                     <p class="mt-4 text-xs text-slate-600 bg-slate-50 p-3.5 rounded-xl border border-slate-100">
-                        <strong>Como usar:</strong> Anote o número de protocolo emitido. Se o problema não for resolvido ou respondido em 30 dias, leve esse protocolo ao Ministério Público.
+                        <strong>Como usar:</strong> Anote sempre o número de protocolo emitido. Se o problema não for resolvido ou respondido em 30 dias, encaminhe esse protocolo ao Ministério Público.
                     </p>
                 </div>
-                <div class="mt-6">
-                    <a href="https://falabr.cgu.gov.br/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white font-semibold px-5 py-3 rounded-xl text-sm transition">
-                        Acessar Fala.BR
+                <div class="mt-6 flex flex-wrap gap-3">
+                    <a href="https://www.teresopolis.rj.gov.br/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white font-semibold px-5 py-3 rounded-xl text-sm transition">
+                        Prefeitura de Teresópolis
                         <svg class="w-4 h-4 text-emerald" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                    </a>
+                    <a href="https://falabr.cgu.gov.br/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-navy font-semibold px-4 py-3 rounded-xl text-sm transition">
+                        Fala.BR
                     </a>
                 </div>
             </div>
 
-
-            <!-- Canal 2: Ministério Público -->
+            <!-- Canal 2: Ministério Público (MPRJ / MPF) -->
             <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between mb-4">
                         <span class="px-3 py-1 rounded-lg bg-amber/20 text-amber-dark text-xs font-bold">Defesa do Patrimônio Público</span>
-                        <span class="text-xs font-semibold text-slate-500">CNMP / MPE / MPF</span>
+                        <span class="text-xs font-semibold text-slate-500">MPRJ / MPF</span>
                     </div>
-                    <h3 class="text-xl font-bold text-navy">Ministério Público (CNMP / MPE / MPF)</h3>
+                    <h3 class="text-xl font-bold text-navy">Ministério Público (MPRJ / MPF)</h3>
                     <p class="text-slate-600 text-sm mt-2 leading-relaxed">
                         Indicado para denúncias de improbidade administrativa, suspeita de superfaturamento em contratos, omissão grave na saúde ou irregularidades envolvendo recursos públicos.
                     </p>
@@ -657,76 +591,81 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                         <strong>Como usar:</strong> Envie relato objetivo acompanhado de fotos, links do Portal da Transparência e protocolos da Ouvidoria. É possível solicitar sigilo.
                     </p>
                 </div>
-                <div class="mt-6">
-                    <a href="https://www.mpf.mp.br/mpfservicos" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white font-semibold px-5 py-3 rounded-xl text-sm transition">
-                        Acessar MPF Serviços
+                <div class="mt-6 flex flex-wrap gap-3">
+                    <a href="https://www.mprj.mp.br/comunicacao/ouvidoria" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white font-semibold px-5 py-3 rounded-xl text-sm transition">
+                        Ouvidoria do MPRJ
                         <svg class="w-4 h-4 text-emerald" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                    </a>
+                    <a href="https://www.mpf.mp.br/mpfservicos" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-navy font-semibold px-4 py-3 rounded-xl text-sm transition">
+                        MPF Serviços
                     </a>
                 </div>
             </div>
 
-
-            <!-- Canal 3: Tribunais de Contas -->
+            <!-- Canal 3: Tribunal de Contas (TCE-RJ / TCU) -->
             <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between mb-4">
                         <span class="px-3 py-1 rounded-lg bg-emerald/15 text-emerald-dark text-xs font-bold">Auditoria de Gastos Públicos</span>
-                        <span class="text-xs font-semibold text-slate-500">Portal dos TCs / Atricon</span>
+                        <span class="text-xs font-semibold text-slate-500">TCE-RJ / Atricon</span>
                     </div>
-                    <h3 class="text-xl font-bold text-navy">Tribunais de Contas (TCE / TCM / TCU)</h3>
+                    <h3 class="text-xl font-bold text-navy">Tribunal de Contas (TCE-RJ / TCU)</h3>
                     <p class="text-slate-600 text-sm mt-2 leading-relaxed">
-                        Fiscaliza licitações, contratos de semáforos e radares, despesas com festas ou decoração e a correta aplicação do orçamento municipal.
+                        Fiscaliza licitações, contratos de semáforos e radares, despesas com festas ou decoração e a correta aplicação do orçamento do Município de Teresópolis.
                     </p>
                     <p class="mt-4 text-xs text-slate-600 bg-slate-50 p-3.5 rounded-xl border border-slate-100">
-                        <strong>Como usar:</strong> Localize o Tribunal de Contas do seu estado pelo portal da Atricon e protocole representação com os dados do contrato ou despesa suspeita.
+                        <strong>Como usar:</strong> Acesse a Ouvidoria do TCE-RJ para protocolar representações com os dados do contrato, empenho ou despesa suspeita.
                     </p>
                 </div>
-                <div class="mt-6">
-                    <a href="https://atricon.org.br/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white font-semibold px-5 py-3 rounded-xl text-sm transition">
-                        Acessar Portal Atricon
+                <div class="mt-6 flex flex-wrap gap-3">
+                    <a href="https://www.tcerj.tc.br/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white font-semibold px-5 py-3 rounded-xl text-sm transition">
+                        Acessar TCE-RJ
                         <svg class="w-4 h-4 text-emerald" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                    </a>
+                    <a href="https://atricon.org.br/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-navy font-semibold px-4 py-3 rounded-xl text-sm transition">
+                        Portal Atricon
                     </a>
                 </div>
             </div>
 
-
-            <!-- Canal 4: Portal da Transparência / LAI -->
+            <!-- Canal 4: Portal da Transparência de Teresópolis & LAI -->
             <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between mb-4">
                         <span class="px-3 py-1 rounded-lg bg-sky-100 text-sky-800 text-xs font-bold">Lei nº 12.527/2011</span>
                         <span class="text-xs font-semibold text-slate-500">Transparência Ativa</span>
                     </div>
-                    <h3 class="text-xl font-bold text-navy">Portal da Transparência &amp; Acesso à Informação</h3>
+                    <h3 class="text-xl font-bold text-navy">Portal da Transparência de Teresópolis &amp; LAI</h3>
                     <p class="text-slate-600 text-sm mt-2 leading-relaxed">
-                        Acompanhe repasses, convênios, despesas e contratos públicos. Se a prefeitura omitir documentos, exija acesso imediato pela Lei de Acesso à Informação (LAI).
+                        Acompanhe receitas, despesas, licitações e contratos de Teresópolis. Caso algum documento esteja indisponível, exija acesso formal pela Lei de Acesso à Informação (LAI).
                     </p>
                     <p class="mt-4 text-xs text-slate-600 bg-slate-50 p-3.5 rounded-xl border border-slate-100">
-                        <strong>Como usar:</strong> Consulte repasses ao seu município e utilize a LAI para pedir cópia integral de licitações e notas fiscais (prazo legal de resposta: 20 dias).
+                        <strong>Como usar:</strong> Consulte contratos e empenhos no portal municipal e utilize a LAI para pedir cópia integral de processos (prazo legal de resposta: 20 dias).
                     </p>
                 </div>
-                <div class="mt-6">
-                    <a href="https://portaldatransparencia.gov.br/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white font-semibold px-5 py-3 rounded-xl text-sm transition">
-                        Acessar Portal da Transparência
+                <div class="mt-6 flex flex-wrap gap-3">
+                    <a href="https://transparencia.teresopolis.rj.gov.br/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white font-semibold px-5 py-3 rounded-xl text-sm transition">
+                        Transparência Teresópolis
                         <svg class="w-4 h-4 text-emerald" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                    </a>
+                    <a href="https://portaldatransparencia.gov.br/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-navy font-semibold px-4 py-3 rounded-xl text-sm transition">
+                        Transparência Federal
                     </a>
                 </div>
             </div>
         </div>
     </section>
 
-
-    <!-- ==================== 7. RODAPÉ INSTITUCIONAL ==================== -->
+    <!-- ==================== 6. RODAPÉ INSTITUCIONAL ==================== -->
     <footer class="bg-navy-dark text-slate-400 py-12 border-t border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
             <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
                 <div>
                     <span class="text-xl font-extrabold text-white">Olho <span class="text-emerald">Cidadão</span></span>
                     <p class="text-xs text-slate-400 mt-1 max-w-md leading-relaxed">
-                        Iniciativa independente de controle social e participação popular. A cidade melhora quando o cidadão fiscaliza com responsabilidade e transparência.
+                        Iniciativa independente de controle social e participação popular em Teresópolis (RJ). A cidade melhora quando o cidadão fiscaliza com responsabilidade e transparência.
                     </p>
                 </div>
-
 
                 <div class="flex flex-wrap items-center gap-4 text-xs font-semibold">
                     <a href="mailto:cidadaoolho26@gmail.com" class="inline-flex items-center gap-1.5 text-slate-300 hover:text-emerald transition">
@@ -734,19 +673,12 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                         cidadaoolho26@gmail.com
                     </a>
 
-
-                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 text-white px-3.5 py-2 rounded-xl transition">
+                    <a href="https://www.facebook.com/share/19raKNph4v/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 text-white px-3.5 py-2 rounded-xl transition">
                         <svg class="w-4 h-4 text-emerald" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
                         Página no Facebook
                     </a>
-
-
-                    <button type="button" onclick="toggleConfigModal()" class="text-amber hover:underline px-2 py-1">
-                        Configurar Drive + E-mail
-                    </button>
                 </div>
             </div>
-
 
             <div class="border-t border-white/10 pt-6 text-xs leading-relaxed space-y-2">
                 <p>
@@ -759,248 +691,33 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
         </div>
     </footer>
 
-
-    <!-- ==================== 6. MODAL DE CONFIGURAÇÃO ADMINISTRATIVA ==================== -->
-    <div id="configModal" class="hidden fixed inset-0 z-50 bg-navy-dark/80 backdrop-blur-sm flex items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-8 space-y-5">
-            <!-- Cabeçalho do Modal -->
-            <div class="flex items-center justify-between border-b border-slate-100 pb-4">
-                <div>
-                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-dark">Painel Administrativo</span>
-                    <h3 class="text-xl font-extrabold text-navy">Configurar Drive + E-mail</h3>
-                </div>
-                <button type="button" onclick="toggleConfigModal()" aria-label="Fechar Modal" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 transition">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-                </button>
-            </div>
-
-
-            <!-- Arquitetura Oficial das Contas -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
-                    <span class="block font-bold uppercase text-slate-400 text-[10px]">Dona da Pasta no Drive (Privada)</span>
-                    <span class="block text-sm font-extrabold text-navy mt-1 break-all">tabilcont@gmail.com</span>
-                    <span class="block text-slate-600 mt-1">Pasta: <strong>DENÚNCIAS</strong> (manter <strong>Restrita / Privada</strong>)</span>
-                </div>
-                <div class="bg-emerald/10 border border-emerald/25 rounded-2xl p-4">
-                    <span class="block font-bold uppercase text-emerald-dark text-[10px]">E-mail de Controle (Alertas)</span>
-                    <span class="block text-sm font-extrabold text-navy mt-1 break-all">cidadaoolho26@gmail.com</span>
-                    <span class="block text-slate-600 mt-1">Recebe o relato completo e o link direto da subpasta</span>
-                </div>
-            </div>
-
-
-            <!-- Instruções Passo a Passo -->
-            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-2 text-xs text-slate-700 leading-relaxed">
-                <p class="font-bold text-navy text-sm">Passo a passo para ativar o recebimento real:</p>
-                <ol class="list-decimal list-inside space-y-1.5">
-                    <li>No Google Drive de <strong>tabilcont@gmail.com</strong>, mantenha a pasta <strong>DENÚNCIAS</strong> como <strong>Restrita</strong> e compartilhe-a de forma privada apenas com <strong>cidadaoolho26@gmail.com</strong> (para abrir os links recebidos nos alertas).</li>
-                    <li>Acesse <strong>script.google.com</strong> logado em <strong>tabilcont@gmail.com</strong>, clique em <em>Novo projeto</em> e cole o código abaixo (ele localiza a pasta <code>DENÚNCIAS</code> automaticamente, sem precisar de ID).</li>
-                    <li>Clique em <strong>Implantar &gt; Nova implantação &gt; App da Web</strong>. Configure <strong>Executar como: Eu (tabilcont@gmail.com)</strong> e <strong>Quem pode acessar: Qualquer pessoa</strong>. Autorize as permissões e copie a URL gerada (terminada em <code>/exec</code>).</li>
-                    <li>Cole a URL abaixo para testar agora neste navegador. Para publicar para todos os cidadãos, cole essa mesma URL dentro da constante <code>DEFAULT_APPS_SCRIPT_URL</code> no topo do JavaScript deste arquivo <code>index.html</code> antes de hospedá-lo.</li>
-                </ol>
-            </div>
-
-
-            <!-- Campo de Teste / Salvamento no Navegador Atual -->
-            <div>
-                <label for="scriptUrlInput" class="block text-xs font-bold uppercase text-navy mb-1.5">
-                    URL do App da Web (/exec) — Teste / Salvar neste navegador
-                </label>
-                <input type="url" id="scriptUrlInput" placeholder="https://script.google.com/macros/s/AKfycb.../exec" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-slate-800 focus:border-emerald focus:outline-none">
-            </div>
-
-
-            <!-- Código Google Apps Script Completo -->
-            <div class="bg-navy rounded-2xl p-4 text-slate-200 space-y-2.5">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                    <span class="text-xs font-bold text-emerald">Google Apps Script (Colar em script.google.com na conta tabilcont@gmail.com)</span>
-                    <button type="button" onclick="copiarAppsScript()" class="text-xs bg-emerald hover:bg-emerald-dark text-navy font-bold px-3.5 py-2 rounded-xl transition shrink-0">
-                        Copiar Script
-                    </button>
-                </div>
-                <pre id="appsScriptCode" class="text-[11px] font-mono overflow-x-auto text-slate-300 leading-relaxed max-h-64">function doPost(e) {
-  try {
-    var data = JSON.parse(e.postData.contents);
-    var emailControle = "cidadaoolho26@gmail.com";
-
-
-    // Busca automaticamente a pasta DENÚNCIAS (inclusive com espaços extras no nome) ou cria se não existir
-    var folders = DriveApp.searchFolders("title contains 'DENÚNCIAS' and trashed = false");
-    var pastaRaiz = folders.hasNext() ? folders.next() : DriveApp.createFolder("DENÚNCIAS");
-
-
-    // Cria subpasta exclusiva por protocolo: [PROTOCOLO] - [BAIRRO] - [CATEGORIA]
-    var protocolo = data.protocolo || ("OC-" + new Date().getFullYear() + "-0000");
-    var bairro = (data.bairro || "Sem Bairro").trim();
-    var categoria = (data.categoria || "Geral").trim();
-    var nomeSubpasta = protocolo + " - " + bairro + " - " + categoria;
-    var subPasta = pastaRaiz.createFolder(nomeSubpasta);
-
-
-    // Monta o arquivo de texto completo
-    var identificacao = data.anonimo
-      ? "Envio Anônimo (Sigilo Cidadão)"
-      : ((data.nome || "Não informado") + " | Contato: " + (data.contato || "Não informado"));
-
-
-    var resumoTexto =
-      "====================================================\n" +
-      "OLHO CIDADÃO - CONTROLE SOCIAL E FISCALIZAÇÃO\n" +
-      "PROTOCOLO: " + protocolo + "\n" +
-      "====================================================\n" +
-      "TIPO DE MANIFESTAÇÃO: " + (data.tipoManifestacao || "") + "\n" +
-      "CATEGORIA: " + categoria + "\n" +
-      "BAIRRO: " + bairro + "\n" +
-      "RUA / REFERÊNCIA: " + (data.ruaReferencia || "") + "\n" +
-      "DATA DO OCORRIDO: " + (data.dataOcorrido || "") + "\n" +
-      "IDENTIFICAÇÃO: " + identificacao + "\n" +
-      "----------------------------------------------------\n" +
-      "RELATO DETALHADO:\n" + (data.relato || "") + "\n" +
-      "====================================================";
-
-
-    subPasta.createFile("Relato_" + protocolo + ".txt", resumoTexto);
-
-
-    // Decodifica e salva todas as imagens enviadas dentro da subpasta
-    var qtdFotos = 0;
-    if (data.arquivos &amp;&amp; data.arquivos.length &gt; 0) {
-      qtdFotos = data.arquivos.length;
-      data.arquivos.forEach(function(arq, i) {
-        var bytes = Utilities.base64Decode(arq.base64);
-        var blob = Utilities.newBlob(bytes, arq.tipo || "image/jpeg", arq.nome || ("foto_" + (i + 1) + ".jpg"));
-        subPasta.createFile(blob);
-      });
-    }
-
-
-    // Dispara e-mail de notificação para o e-mail de controle com o link da subpasta
-    var assunto = "[Olho Cidadão] " + protocolo + " | " + categoria + " - " + bairro;
-    var corpoEmail =
-      "Nova demanda recebida na plataforma Olho Cidadão.\n\n" +
-      resumoTexto + "\n\n" +
-      "Quantidade de fotos anexadas: " + qtdFotos + "\n" +
-      "Link direto da subpasta no Google Drive:\n" +
-      subPasta.getUrl() + "\n\n" +
-      "(Lembrete: certifique-se de que a pasta DENÚNCIAS de tabilcont@gmail.com está compartilhada de forma privada com cidadaoolho26@gmail.com.)";
-
-
-    MailApp.sendEmail(emailControle, assunto, corpoEmail);
-
-
-    return ContentService.createTextOutput(JSON.stringify({ status: "ok", protocolo: protocolo }))
-      .setMimeType(ContentService.MimeType.JSON);
-  } catch (err) {
-    return ContentService.createTextOutput(JSON.stringify({ status: "erro", mensagem: err.toString() }))
-      .setMimeType(ContentService.MimeType.JSON);
-  }
-}</pre>
-            </div>
-
-
-            <!-- Ações do Modal -->
-            <div class="flex flex-wrap justify-end gap-3 pt-2">
-                <button type="button" onclick="limparUrlLocal()" class="px-4 py-2.5 rounded-xl text-xs font-semibold text-slate-500 hover:bg-slate-100 transition">
-                    Limpar URL Local
-                </button>
-                <button type="button" onclick="toggleConfigModal()" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-600 hover:bg-slate-100 transition">
-                    Fechar
-                </button>
-                <button type="button" onclick="salvarUrlConfig()" class="bg-emerald hover:bg-emerald-dark text-navy font-bold px-5 py-2.5 rounded-xl text-sm transition shadow-sm">
-                    Salvar e Ativar
-                </button>
-            </div>
-        </div>
-    </div>
-
-
     <!-- ==================== NOTIFICAÇÃO TOAST CUSTOMIZADA (SEM ALERT) ==================== -->
     <div id="toastBox" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 bg-navy text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-emerald/40 flex items-center gap-3 max-w-sm pointer-events-none">
         <span class="w-2.5 h-2.5 rounded-full bg-emerald shrink-0"></span>
         <span id="toastMessage" class="text-sm font-medium">Ação concluída!</span>
     </div>
 
-
     <!-- ==================== JAVASCRIPT DA APLICAÇÃO ==================== -->
     <script>
         /**
-         * ============================================================================
-         * CONFIGURAÇÃO DE PUBLICAÇÃO (ADMINISTRADOR)
-         * ============================================================================
-         * Após implantar o Google Apps Script na conta tabilcont@gmail.com como
-         * "App da Web" (Acesso: Qualquer pessoa), cole a URL terminada em "/exec"
-         * entre as aspas abaixo antes de hospedar este index.html para o público.
-         *
-         * Exemplo:
-         * const DEFAULT_APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycb.../exec";
+         * URL de implantação (Web App) do Google Apps Script.
+         * Caso o script seja reimplantado em uma nova URL, basta substituir o endereço abaixo.
          */
-        const DEFAULT_APPS_SCRIPT_URL = "";
-
-
-        // Constante de armazenamento local para testes administrativos sem editar o código
-        const STORAGE_URL_KEY = "olhoCidadao_appsScriptUrl";
-
+        const DEFAULT_APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxPdLO_yOdjk1TghVsjFZMgMIMCBbyEPHI3TSHr25OzvNzFaqb8UmS4mQCZuXDMvtK-A/exec";
 
         // Estado em memória
         let fotosSelecionadas = [];
         let ultimoDossieTexto = "";
         let ultimoProtocolo = "";
 
-
-        /**
-         * Retorna a URL ativa do Google Apps Script:
-         * prioriza o valor salvo no localStorage (para testes), senão usa DEFAULT_APPS_SCRIPT_URL.
-         */
-        function obterUrlScriptAtiva() {
-            const localUrl = localStorage.getItem(STORAGE_URL_KEY);
-            if (localUrl && localUrl.trim() !== "") {
-                return localUrl.trim();
-            }
-            return DEFAULT_APPS_SCRIPT_URL.trim();
-        }
-
-
-        /**
-         * Atualiza os indicadores visuais informando se a integração real está ativa ou em modo demonstração.
-         */
-        function atualizarIndicadoresIntegracao() {
-            const url = obterUrlScriptAtiva();
-            const ativa = url.startsWith("https://script.google.com/");
-            const headerDot = document.getElementById("headerStatusDot");
-            const formDot = document.getElementById("formStatusDot");
-            const formLabel = document.getElementById("formStatusLabel");
-            const demoBanner = document.getElementById("demoModeBanner");
-
-
-            if (ativa) {
-                headerDot.className = "w-2 h-2 rounded-full bg-emerald";
-                formDot.className = "w-2 h-2 rounded-full bg-emerald animate-pulse";
-                formLabel.textContent = "Conectado • Pasta DENÚNCIAS + cidadaoolho26@gmail.com";
-                demoBanner.classList.add("hidden");
-            } else {
-                headerDot.className = "w-2 h-2 rounded-full bg-amber";
-                formDot.className = "w-2 h-2 rounded-full bg-amber";
-                formLabel.textContent = "Modo Demonstração • Pasta DENÚNCIAS";
-                demoBanner.classList.remove("hidden");
-            }
-        }
-
-
         /**
          * Inicialização ao carregar o DOM.
          */
         document.addEventListener("DOMContentLoaded", () => {
-            // Define data atual como padrão no campo Data do Ocorrido
+            // Define a data atual como padrão no campo Data do Ocorrido
             const hoje = new Date().toISOString().split("T")[0];
             document.getElementById("dataOcorrido").value = hoje;
-
-
-            // Preenche input do modal com a URL ativa
-            document.getElementById("scriptUrlInput").value = obterUrlScriptAtiva();
-            atualizarIndicadoresIntegracao();
         });
-
 
         /**
          * Controle do Menu Mobile.
@@ -1011,7 +728,6 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
         mobileMenu.querySelectorAll("a").forEach(link => {
             link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
         });
-
 
         /**
          * Exibe notificação toast customizada (sem uso de alert).
@@ -1027,9 +743,8 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
             }, 3800);
         }
 
-
         /**
-         * Pré-seleciona o eixo clicado no formulário e faz rolagem suave.
+         * Pré-seleciona o eixo clicado no formulário e faz rolagem suave até #formulario.
          */
         function selecionarEixo(nomeCategoria) {
             const selectCategoria = document.getElementById("categoria");
@@ -1038,9 +753,8 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
             mostrarToast(`Categoria "${nomeCategoria}" selecionada.`);
         }
 
-
         /**
-         * Toggle "Enviar de forma anônima": oculta e limpa a obrigatoriedade de Nome e Contato.
+         * Toggle "Enviar de forma anônima": oculta os campos de Nome e Contato.
          */
         const anonimoToggle = document.getElementById("anonimoToggle");
         const identificacaoWrapper = document.getElementById("identificacaoWrapper");
@@ -1052,26 +766,21 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
             }
         });
 
-
         // ==================== UPLOAD & COMPRESSÃO VIA HTML5 CANVAS ====================
         const dropZone = document.getElementById("dropZone");
         const fotosInput = document.getElementById("fotosInput");
         const previewGrid = document.getElementById("previewGrid");
 
-
         dropZone.addEventListener("click", () => fotosInput.click());
-
 
         dropZone.addEventListener("dragover", (e) => {
             e.preventDefault();
             dropZone.classList.add("border-emerald", "bg-emerald/10");
         });
 
-
         dropZone.addEventListener("dragleave", () => {
             dropZone.classList.remove("border-emerald", "bg-emerald/10");
         });
-
 
         dropZone.addEventListener("drop", (e) => {
             e.preventDefault();
@@ -1081,14 +790,12 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
             }
         });
 
-
         fotosInput.addEventListener("change", (e) => {
             if (e.target.files && e.target.files.length > 0) {
                 processarArquivosImagem(e.target.files);
                 fotosInput.value = "";
             }
         });
-
 
         /**
          * Comprime a imagem no navegador usando HTML5 Canvas:
@@ -1107,26 +814,21 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
                             let targetWidth = img.width;
                             let targetHeight = img.height;
 
-
                             if (targetWidth > MAX_WIDTH) {
                                 targetHeight = Math.round(img.height * (MAX_WIDTH / targetWidth));
                                 targetWidth = MAX_WIDTH;
                             }
 
-
                             const canvas = document.createElement("canvas");
                             canvas.width = targetWidth;
                             canvas.height = targetHeight;
 
-
                             const ctx = canvas.getContext("2d");
                             ctx.drawImage(img, 0, 0, targetWidth, targetHeight);
-
 
                             const dataUrl = canvas.toDataURL("image/jpeg", 0.8);
                             const base64Puro = dataUrl.split(",")[1];
                             const nomeBase = file.name.replace(/\.[^/.]+$/, "");
-
 
                             resolve({
                                 nome: `${nomeBase}.jpg`,
@@ -1146,14 +848,12 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
             });
         }
 
-
         async function processarArquivosImagem(fileList) {
             const arquivosValidos = Array.from(fileList).filter(f => f.type.startsWith("image/"));
             if (arquivosValidos.length === 0) {
                 mostrarToast("Por favor, selecione apenas arquivos de imagem.");
                 return;
             }
-
 
             for (const arquivo of arquivosValidos) {
                 try {
@@ -1166,14 +866,12 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
             renderizarMiniaturas();
         }
 
-
         function renderizarMiniaturas() {
             if (fotosSelecionadas.length === 0) {
                 previewGrid.classList.add("hidden");
                 previewGrid.innerHTML = "";
                 return;
             }
-
 
             previewGrid.classList.remove("hidden");
             previewGrid.innerHTML = fotosSelecionadas.map((foto, index) => `
@@ -1186,25 +884,21 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
             `).join("");
         }
 
-
         function removerFoto(index) {
             fotosSelecionadas.splice(index, 1);
             renderizarMiniaturas();
         }
-
 
         // ==================== SUBMISSÃO DO FORMULÁRIO ====================
         const demandaForm = document.getElementById("demandaForm");
         demandaForm.addEventListener("submit", async (e) => {
             e.preventDefault();
 
-
             const submitBtn = document.getElementById("submitBtn");
             const progressContainer = document.getElementById("progressContainer");
             const progressBar = document.getElementById("progressBar");
             const progressPercent = document.getElementById("progressPercent");
             const progressLabel = document.getElementById("progressLabel");
-
 
             // Captura dos dados
             const tipoManifestacao = document.getElementById("tipoManifestacao").value;
@@ -1217,23 +911,20 @@ type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-
             const nome = anonimo ? "" : document.getElementById("cidadaoNome").value.trim();
             const contato = anonimo ? "" : document.getElementById("cidadaoContato").value.trim();
 
-
-            // Geração do protocolo único OC-2026-XXXX
+            // Geração do protocolo único OC-AAAA-XXXX
             const anoAtual = new Date().getFullYear();
             const codigoAleatorio = Math.floor(1000 + Math.random() * 9000);
             ultimoProtocolo = `OC-${anoAtual}-${codigoAleatorio}`;
-
 
             const dataBr = dataIso ? dataIso.split("-").reverse().join("/") : "Não informada";
             const identTexto = anonimo
                 ? "Envio Anônimo (Sigilo Cidadão)"
                 : `${nome || "Não informado"} | Contato: ${contato || "Não informado"}`;
 
-
             // Dossiê formatado pronto para Ouvidoria / Ministério Público
             ultimoDossieTexto =
 `====================================================
-PLATAFORMA OLHO CIDADÃO - CONTROLE SOCIAL MUNICIPAL
+PLATAFORMA OLHO CIDADÃO - TERESÓPOLIS (RJ)
 PROTOCOLO: ${ultimoProtocolo}
 ====================================================
 TIPO DE MANIFESTAÇÃO: ${tipoManifestacao}
@@ -1253,8 +944,7 @@ Art. 5º, incisos XXXIII e XXXIV, e Art. 37 da Constituição
 Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
 ====================================================`;
 
-
-            // Payload JSON com array arquivos (nome, tipo, base64 puro)
+            // Payload JSON no contrato exato esperado pelo Código.gs
             const payload = {
                 protocolo: ultimoProtocolo,
                 tipoManifestacao: tipoManifestacao,
@@ -1273,17 +963,15 @@ Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
                 }))
             };
 
-
-            // Feedback de envio
+            // Feedback visual de envio
             submitBtn.disabled = true;
             submitBtn.classList.add("opacity-60", "cursor-not-allowed");
             progressContainer.classList.remove("hidden");
-
+            progressLabel.textContent = "Enviando registro e evidências com segurança...";
 
             let pct = 15;
             progressBar.style.width = `${pct}%`;
             progressPercent.textContent = `${pct}%`;
-
 
             const animacao = setInterval(() => {
                 if (pct < 85) {
@@ -1293,61 +981,28 @@ Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
                 }
             }, 220);
 
-
-            const urlAtiva = obterUrlScriptAtiva();
-            const integracaoAtiva = urlAtiva.startsWith("https://script.google.com/");
-
-
             try {
-                if (integracaoAtiva) {
-                    progressLabel.textContent = "Enviando para a pasta DENÚNCIAS no Drive e notificando cidadaoolho26@gmail.com...";
-                    await fetch(urlAtiva, {
-                        method: "POST",
-                        mode: "no-cors",
-                        headers: {
-                            "Content-Type": "text/plain;charset=utf-8"
-                        },
-                        body: JSON.stringify(payload)
-                    });
-                } else {
-                    progressLabel.textContent = "Gerando protocolo e dossiê em modo demonstração...";
-                    await new Promise(resolve => setTimeout(resolve, 850));
-                }
-
+                await fetch(DEFAULT_APPS_SCRIPT_URL, {
+                    method: "POST",
+                    mode: "no-cors",
+                    headers: {
+                        "Content-Type": "text/plain;charset=utf-8"
+                    },
+                    body: JSON.stringify(payload)
+                });
 
                 clearInterval(animacao);
                 progressBar.style.width = "100%";
                 progressPercent.textContent = "100%";
-                progressLabel.textContent = "Concluído!";
-
+                progressLabel.textContent = "Envio concluído!";
 
                 setTimeout(() => {
                     demandaForm.classList.add("hidden");
-                    document.getElementById("demoModeBanner").classList.add("hidden");
                     document.getElementById("protocoloValor").textContent = ultimoProtocolo;
                     document.getElementById("dossiePreview").textContent = ultimoDossieTexto;
-
-
-                    const confirmacaoTitulo = document.getElementById("confirmacaoTitulo");
-                    const confirmacaoStatus = document.getElementById("confirmacaoStatus");
-                    const avisoDemo = document.getElementById("avisoDemoPosEnvio");
-
-
-                    if (integracaoAtiva) {
-                        confirmacaoTitulo.textContent = "Demanda Enviada com Sucesso!";
-                        confirmacaoStatus.textContent = "Registro salvo na pasta DENÚNCIAS no Google Drive com alerta encaminhado para cidadaoolho26@gmail.com.";
-                        avisoDemo.classList.add("hidden");
-                    } else {
-                        confirmacaoTitulo.textContent = "Protocolo Gerado (Modo Demonstração)";
-                        confirmacaoStatus.textContent = "A URL do Apps Script ainda não foi configurada. Copie o dossiê abaixo ou ative a integração.";
-                        avisoDemo.classList.remove("hidden");
-                    }
-
-
                     document.getElementById("confirmacaoCard").classList.remove("hidden");
-                    mostrarToast(`Protocolo ${ultimoProtocolo} gerado!`);
+                    mostrarToast(`Protocolo ${ultimoProtocolo} gerado com sucesso!`);
                 }, 350);
-
 
             } catch (err) {
                 clearInterval(animacao);
@@ -1358,13 +1013,11 @@ Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
             }
         });
 
-
-        // ==================== UTILITÁRIOS DE CLIPBOARD, RESET E MODAL ====================
-
+        // ==================== UTILITÁRIOS DE CLIPBOARD E RESET ====================
 
         /**
          * Copia texto para a área de transferência utilizando textarea + execCommand('copy')
-         * para máxima compatibilidade inclusive dentro de iframes.
+         * para máxima compatibilidade inclusive dentro de iframes e dispositivos móveis.
          */
         function copiarTextoSeguro(texto, msgSucesso) {
             const temp = document.createElement("textarea");
@@ -1383,17 +1036,9 @@ Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
             document.body.removeChild(temp);
         }
 
-
         function copiarDossie() {
             copiarTextoSeguro(ultimoDossieTexto, "Dossiê copiado! Pronto para colar na Ouvidoria ou MP.");
         }
-
-
-        function copiarAppsScript() {
-            const scriptTexto = document.getElementById("appsScriptCode").textContent;
-            copiarTextoSeguro(scriptTexto, "Google Apps Script copiado!");
-        }
-
 
         function novaDemanda() {
             demandaForm.reset();
@@ -1401,47 +1046,17 @@ Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
             renderizarMiniaturas();
             identificacaoWrapper.classList.remove("hidden");
 
-
             const hoje = new Date().toISOString().split("T")[0];
             document.getElementById("dataOcorrido").value = hoje;
-
 
             const submitBtn = document.getElementById("submitBtn");
             submitBtn.disabled = false;
             submitBtn.classList.remove("opacity-60", "cursor-not-allowed");
 
-
             document.getElementById("progressContainer").classList.add("hidden");
             document.getElementById("progressBar").style.width = "0%";
             document.getElementById("confirmacaoCard").classList.add("hidden");
             demandaForm.classList.remove("hidden");
-            atualizarIndicadoresIntegracao();
-        }
-
-
-        function toggleConfigModal() {
-            document.getElementById("configModal").classList.toggle("hidden");
-        }
-
-
-        function salvarUrlConfig() {
-            const valor = document.getElementById("scriptUrlInput").value.trim();
-            if (valor !== "" && !valor.startsWith("https://script.google.com/")) {
-                mostrarToast("Insira uma URL válida iniciada por https://script.google.com/");
-                return;
-            }
-            localStorage.setItem(STORAGE_URL_KEY, valor);
-            atualizarIndicadoresIntegracao();
-            toggleConfigModal();
-            mostrarToast(valor ? "URL salva! Integração ativada neste navegador." : "Modo demonstração ativado.");
-        }
-
-
-        function limparUrlLocal() {
-            localStorage.removeItem(STORAGE_URL_KEY);
-            document.getElementById("scriptUrlInput").value = DEFAULT_APPS_SCRIPT_URL;
-            atualizarIndicadoresIntegracao();
-            mostrarToast("URL local removida.");
         }
     </script>
 </body>
