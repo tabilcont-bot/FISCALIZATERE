@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
@@ -41,6 +41,7 @@
 </head>
 <body class="bg-surface text-slate-800 font-sans antialiased selection:bg-emerald selection:text-white overflow-x-hidden">
 
+
     <!-- ==================== 1. CABEÇALHO FIXO ==================== -->
     <header class="sticky top-0 z-40 bg-navy/95 backdrop-blur-md text-white shadow-lg border-b border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -73,16 +74,19 @@
                     </div>
                 </a>
 
+
                 <!-- Navegação Desktop -->
                 <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium">
                     <a href="#eixos" class="text-slate-200 hover:text-emerald transition-colors py-2">Eixos de Fiscalização</a>
                     <a href="#formulario" class="text-slate-200 hover:text-emerald transition-colors py-2">Registrar Demanda</a>
                     <a href="#canais" class="text-slate-200 hover:text-emerald transition-colors py-2">Canais Oficiais</a>
-                    <button type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-2 text-xs font-semibold text-slate-300 hover:text-amber bg-white/5 hover:bg-white/10 border border-white/10 px-3.5 py-2 rounded-xl transition">
+                    <button<button style="display: none;" ...
+type="button" onclick="toggleConfigModal()" class="inline-flex items-center gap-2 text-xs font-semibold text-slate-300 hover:text-amber bg-white/5 hover:bg-white/10 border border-white/10 px-3.5 py-2 rounded-xl transition">
                         <span id="headerStatusDot" class="w-2 h-2 rounded-full bg-amber"></span>
                         Configurar Drive + E-mail
                     </button>
                 </nav>
+
 
                 <!-- Botão Menu Mobile -->
                 <button id="mobileMenuBtn" type="button" aria-label="Abrir Menu de Navegação" class="lg:hidden p-3 rounded-xl text-slate-200 hover:bg-navy-light focus:outline-none">
@@ -92,6 +96,7 @@
                 </button>
             </div>
         </div>
+
 
         <!-- Menu Mobile Expansível -->
         <div id="mobileMenu" class="hidden lg:hidden bg-navy-dark border-t border-white/10 px-4 pt-3 pb-5 space-y-2">
@@ -104,6 +109,7 @@
             </button>
         </div>
     </header>
+
 
     <!-- ==================== 2. HERO / MISSÃO CONSTITUCIONAL ==================== -->
     <section id="topo" class="relative overflow-hidden bg-gradient-to-br from-navy via-navy to-navy-light text-white pt-14 pb-20 sm:pt-20 sm:pb-28">
@@ -119,6 +125,7 @@
             </svg>
         </div>
 
+
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-12 gap-10 items-center">
                 <div class="lg:col-span-7 space-y-6">
@@ -127,13 +134,16 @@
                         Constituição Federal • Art. 1º Parágrafo Único, Art. 5º e Art. 37
                     </div>
 
+
                     <h1 class="text-3xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight leading-tight">
                         Fiscalização Ativa e <span class="text-emerald">Transparência Municipal</span>
                     </h1>
 
+
                     <p class="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl border-l-4 border-emerald pl-4 bg-white/5 py-3.5 pr-4 rounded-r-xl">
                         Todo poder emana do povo. A Constituição garante a cada cidadão o direito e o dever de exercer o <strong>controle social</strong> sobre a gestão pública e a representação política. O <strong>Olho Cidadão</strong> transforma relatos e evidências do dia a dia em cobrança organizada por serviços eficientes e uso responsável do dinheiro público.
                     </p>
+
 
                     <div class="flex flex-col sm:flex-row gap-4 pt-2">
                         <a href="#formulario" class="inline-flex items-center justify-center gap-2.5 bg-emerald hover:bg-emerald-dark text-navy font-bold px-7 py-4 rounded-xl shadow-lg shadow-emerald/20 transition-all text-base">
@@ -148,6 +158,7 @@
                     </div>
                 </div>
 
+
                 <!-- Cartão de Pilares do Controle Social -->
                 <div class="lg:col-span-5">
                     <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-8 shadow-2xl space-y-5">
@@ -155,6 +166,7 @@
                             <h2 class="text-lg font-bold text-white">Como Funciona a Fiscalização</h2>
                             <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-emerald/20 text-emerald">100% Cívico</span>
                         </div>
+
 
                         <div class="space-y-4">
                             <div class="flex items-start gap-3.5">
@@ -165,6 +177,7 @@
                                 </div>
                             </div>
 
+
                             <div class="flex items-start gap-3.5">
                                 <div class="w-9 h-9 rounded-xl bg-amber/20 text-amber flex items-center justify-center font-bold shrink-0">2</div>
                                 <div>
@@ -172,6 +185,7 @@
                                     <p class="text-xs sm:text-sm text-slate-300 mt-0.5">Você pode optar pelo anonimato total. O registro gera protocolo e dossiê organizado.</p>
                                 </div>
                             </div>
+
 
                             <div class="flex items-start gap-3.5">
                                 <div class="w-9 h-9 rounded-xl bg-sky-400/20 text-sky-300 flex items-center justify-center font-bold shrink-0">3</div>
@@ -187,6 +201,7 @@
         </div>
     </section>
 
+
     <!-- ==================== 3. EIXOS DE FISCALIZAÇÃO ==================== -->
     <section id="eixos" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
@@ -200,6 +215,7 @@
                 Toque em qualquer card abaixo para pré-selecionar a categoria no formulário e iniciar seu registro agora mesmo.
             </p>
         </div>
+
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             <!-- Eixo 1: Infraestrutura & Ruas -->
@@ -221,6 +237,7 @@
                 </div>
             </button>
 
+
             <!-- Eixo 2: Saúde Pública -->
             <button type="button" onclick="selecionarEixo('Saúde Pública')" class="text-left group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-emerald transition-all flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-emerald">
                 <div>
@@ -239,6 +256,7 @@
                     <span>&rarr;</span>
                 </div>
             </button>
+
 
             <!-- Eixo 3: Transporte Público -->
             <button type="button" onclick="selecionarEixo('Transporte Público')" class="text-left group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-emerald transition-all flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-emerald">
@@ -259,6 +277,7 @@
                 </div>
             </button>
 
+
             <!-- Eixo 4: Contratos & Equipamentos -->
             <button type="button" onclick="selecionarEixo('Contratos & Equipamentos')" class="text-left group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-amber transition-all flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-amber">
                 <div>
@@ -278,6 +297,7 @@
                 </div>
             </button>
 
+
             <!-- Eixo 5: Eventos & Decoração -->
             <button type="button" onclick="selecionarEixo('Eventos & Decoração')" class="text-left group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-amber transition-all flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-amber">
                 <div>
@@ -296,6 +316,7 @@
                     <span>&rarr;</span>
                 </div>
             </button>
+
 
             <!-- Eixo 6: Portais de Transparência -->
             <button type="button" onclick="selecionarEixo('Portais de Transparência')" class="text-left group bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-emerald transition-all flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-emerald">
@@ -318,6 +339,7 @@
         </div>
     </section>
 
+
     <!-- ==================== 4. FORMULÁRIO DE ENVIO DE DEMANDAS ==================== -->
     <section id="formulario" class="py-16 sm:py-24 bg-slate-100 border-y border-slate-200">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -333,6 +355,7 @@
                         <p class="text-slate-300 text-sm mt-1">Envie sua denúncia, cobrança ou sugestão com fotos e gere seu protocolo imediatamente.</p>
                     </div>
 
+
                     <button type="button" onclick="toggleConfigModal()" class="self-start sm:self-center inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-semibold text-slate-200 border border-white/15 transition shrink-0">
                         <svg class="w-4 h-4 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
@@ -341,6 +364,7 @@
                         Configurar Drive + E-mail
                     </button>
                 </div>
+
 
                 <!-- Faixa discreta de alerta quando URL ainda não configurada -->
                 <div id="demoModeBanner" class="bg-amber/15 border-b border-amber/30 px-6 py-3.5 sm:px-10 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-navy">
@@ -354,6 +378,7 @@
                         Configurar agora &rarr;
                     </button>
                 </div>
+
 
                 <!-- Formulário Principal -->
                 <form id="demandaForm" class="p-6 sm:p-10 space-y-6">
@@ -369,6 +394,7 @@
                                 <option value="Sugestão">Sugestão</option>
                             </select>
                         </div>
+
 
                         <div>
                             <label for="categoria" class="block text-sm font-bold text-navy mb-2">
@@ -386,6 +412,7 @@
                         </div>
                     </div>
 
+
                     <!-- Bairro, Rua/Referência e Data -->
                     <div class="grid grid-cols-1 sm:grid-cols-12 gap-6">
                         <div class="sm:col-span-4">
@@ -395,12 +422,14 @@
                             <input type="text" id="bairro" required placeholder="Ex: Centro" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-800 focus:border-emerald focus:bg-white focus:ring-2 focus:ring-emerald/20 focus:outline-none transition">
                         </div>
 
+
                         <div class="sm:col-span-5">
                             <label for="ruaReferencia" class="block text-sm font-bold text-navy mb-2">
                                 Rua / Ponto de Referência *
                             </label>
                             <input type="text" id="ruaReferencia" required placeholder="Ex: Av. Principal, nº 320 (próximo à UBS)" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-800 focus:border-emerald focus:bg-white focus:ring-2 focus:ring-emerald/20 focus:outline-none transition">
                         </div>
+
 
                         <div class="sm:col-span-3">
                             <label for="dataOcorrido" class="block text-sm font-bold text-navy mb-2">
@@ -410,6 +439,7 @@
                         </div>
                     </div>
 
+
                     <!-- Relato Detalhado -->
                     <div>
                         <label for="relato" class="block text-sm font-bold text-navy mb-2">
@@ -417,6 +447,7 @@
                         </label>
                         <textarea id="relato" rows="4" required placeholder="Descreva os fatos de forma clara e objetiva (horário, linha de ônibus, situação encontrada, número de contrato ou serviço afetado)..." class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-800 focus:border-emerald focus:bg-white focus:ring-2 focus:ring-emerald/20 focus:outline-none transition"></textarea>
                     </div>
+
 
                     <!-- Upload de Múltiplas Fotos (Drag & Drop + Compressão Canvas 1280px JPEG 0.8) -->
                     <div>
@@ -426,6 +457,7 @@
                             </label>
                             <span class="text-xs text-slate-500">Otimização automática para envio rápido</span>
                         </div>
+
 
                         <div id="dropZone" class="border-2 border-dashed border-slate-300 hover:border-emerald rounded-2xl p-6 text-center bg-slate-50 hover:bg-emerald/5 transition-colors cursor-pointer">
                             <input type="file" id="fotosInput" multiple accept="image/*" class="hidden">
@@ -442,9 +474,11 @@
                             </p>
                         </div>
 
+
                         <!-- Grid de Miniaturas -->
                         <div id="previewGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-4 hidden"></div>
                     </div>
+
 
                     <!-- Toggle Anonimato + Identificação -->
                     <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200/90 space-y-4">
@@ -453,6 +487,7 @@
                                 <h3 class="text-sm font-bold text-navy">Privacidade e Identificação</h3>
                                 <p class="text-xs text-slate-500">Ative o botão ao lado para enviar sem informar seu nome ou contato.</p>
                             </div>
+
 
                             <!-- Toggle Switch Estilizado -->
                             <label class="inline-flex items-center gap-3 cursor-pointer select-none">
@@ -464,6 +499,7 @@
                                 <span class="text-xs font-bold text-navy">Enviar de forma anônima</span>
                             </label>
                         </div>
+
 
                         <!-- Campos de Nome e Contato (ocultos quando anônimo estiver ativo) -->
                         <div id="identificacaoWrapper" class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
@@ -482,6 +518,7 @@
                         </div>
                     </div>
 
+
                     <!-- Indicador de Progresso de Envio -->
                     <div id="progressContainer" class="hidden space-y-2 bg-navy/5 p-4 rounded-2xl border border-navy/10">
                         <div class="flex justify-between text-xs font-bold text-navy">
@@ -493,6 +530,7 @@
                         </div>
                     </div>
 
+
                     <!-- Botão de Envio -->
                     <button type="submit" id="submitBtn" class="w-full bg-navy hover:bg-navy-light text-white font-bold py-4 px-6 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2.5 text-base">
                         <svg class="w-5 h-5 text-emerald" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -501,6 +539,7 @@
                         Enviar Demanda e Gerar Protocolo
                     </button>
                 </form>
+
 
                 <!-- Cartão de Confirmação Pós-Envio -->
                 <div id="confirmacaoCard" class="hidden p-6 sm:p-10 bg-emerald/5 border-t border-emerald/20 space-y-6">
@@ -517,16 +556,19 @@
                             </div>
                         </div>
 
+
                         <div class="bg-white px-4 py-2.5 rounded-xl border border-emerald/30 shadow-sm shrink-0">
                             <span class="block text-[10px] uppercase font-bold text-slate-400">Protocolo Único</span>
                             <span id="protocoloValor" class="text-base font-mono font-extrabold text-navy">OC-2026-0000</span>
                         </div>
                     </div>
 
+
                     <!-- Aviso exibido apenas quando enviado em Modo Demonstração -->
                     <div id="avisoDemoPosEnvio" class="hidden bg-amber/15 border border-amber/30 rounded-2xl p-4 text-xs text-navy leading-relaxed">
                         <strong>Atenção — Modo Demonstração:</strong> A URL <code>/exec</code> do Google Apps Script ainda não foi configurada. Este protocolo foi gerado localmente para testes. Para enviar automaticamente à pasta <strong>DENÚNCIAS</strong> e notificar <strong>cidadaoolho26@gmail.com</strong>, configure o script em <em>Configurar Drive + E-mail</em>.
                     </div>
+
 
                     <!-- Dossiê Formatado para Ouvidoria / MP -->
                     <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
@@ -536,6 +578,7 @@
                         <pre id="dossiePreview" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-slate-700 leading-relaxed"></pre>
                     </div>
 
+
                     <!-- Botões Pós-Envio -->
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         <button type="button" onclick="copiarDossie()" class="bg-navy hover:bg-navy-light text-white font-bold py-3.5 px-5 rounded-xl text-sm flex items-center justify-center gap-2 transition shadow-sm">
@@ -544,6 +587,7 @@
                             </svg>
                             Copiar Dossiê para Ouvidoria / MP
                         </button>
+
 
                         <button type="button" onclick="novaDemanda()" class="bg-slate-200 hover:bg-slate-300 text-navy font-bold py-3.5 px-5 rounded-xl text-sm flex items-center justify-center gap-2 transition">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -556,6 +600,7 @@
             </div>
         </div>
     </section>
+
 
     <!-- ==================== 5. CANAIS OFICIAIS DE CONTROLE DIRETO ==================== -->
     <section id="canais" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -570,6 +615,7 @@
                 Além de registrar no Olho Cidadão, você pode protocolar sua cobrança diretamente nos órgãos oficiais. Utilize o dossiê copiado do formulário acima para formalizar com agilidade.
             </p>
         </div>
+
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
             <!-- Canal 1: Ouvidoria Municipal / Fala.BR -->
@@ -595,6 +641,7 @@
                 </div>
             </div>
 
+
             <!-- Canal 2: Ministério Público -->
             <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
                 <div>
@@ -618,6 +665,7 @@
                 </div>
             </div>
 
+
             <!-- Canal 3: Tribunais de Contas -->
             <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
                 <div>
@@ -640,6 +688,7 @@
                     </a>
                 </div>
             </div>
+
 
             <!-- Canal 4: Portal da Transparência / LAI -->
             <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
@@ -666,6 +715,7 @@
         </div>
     </section>
 
+
     <!-- ==================== 7. RODAPÉ INSTITUCIONAL ==================== -->
     <footer class="bg-navy-dark text-slate-400 py-12 border-t border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
@@ -677,22 +727,26 @@
                     </p>
                 </div>
 
+
                 <div class="flex flex-wrap items-center gap-4 text-xs font-semibold">
                     <a href="mailto:cidadaoolho26@gmail.com" class="inline-flex items-center gap-1.5 text-slate-300 hover:text-emerald transition">
                         <svg class="w-4 h-4 text-emerald" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                         cidadaoolho26@gmail.com
                     </a>
 
+
                     <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 text-white px-3.5 py-2 rounded-xl transition">
                         <svg class="w-4 h-4 text-emerald" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
                         Página no Facebook
                     </a>
+
 
                     <button type="button" onclick="toggleConfigModal()" class="text-amber hover:underline px-2 py-1">
                         Configurar Drive + E-mail
                     </button>
                 </div>
             </div>
+
 
             <div class="border-t border-white/10 pt-6 text-xs leading-relaxed space-y-2">
                 <p>
@@ -704,6 +758,7 @@
             </div>
         </div>
     </footer>
+
 
     <!-- ==================== 6. MODAL DE CONFIGURAÇÃO ADMINISTRATIVA ==================== -->
     <div id="configModal" class="hidden fixed inset-0 z-50 bg-navy-dark/80 backdrop-blur-sm flex items-center justify-center p-4">
@@ -719,6 +774,7 @@
                 </button>
             </div>
 
+
             <!-- Arquitetura Oficial das Contas -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                 <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
@@ -733,6 +789,7 @@
                 </div>
             </div>
 
+
             <!-- Instruções Passo a Passo -->
             <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-2 text-xs text-slate-700 leading-relaxed">
                 <p class="font-bold text-navy text-sm">Passo a passo para ativar o recebimento real:</p>
@@ -744,6 +801,7 @@
                 </ol>
             </div>
 
+
             <!-- Campo de Teste / Salvamento no Navegador Atual -->
             <div>
                 <label for="scriptUrlInput" class="block text-xs font-bold uppercase text-navy mb-1.5">
@@ -751,6 +809,7 @@
                 </label>
                 <input type="url" id="scriptUrlInput" placeholder="https://script.google.com/macros/s/AKfycb.../exec" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-slate-800 focus:border-emerald focus:outline-none">
             </div>
+
 
             <!-- Código Google Apps Script Completo -->
             <div class="bg-navy rounded-2xl p-4 text-slate-200 space-y-2.5">
@@ -765,9 +824,11 @@
     var data = JSON.parse(e.postData.contents);
     var emailControle = "cidadaoolho26@gmail.com";
 
+
     // Busca automaticamente a pasta DENÚNCIAS (inclusive com espaços extras no nome) ou cria se não existir
     var folders = DriveApp.searchFolders("title contains 'DENÚNCIAS' and trashed = false");
     var pastaRaiz = folders.hasNext() ? folders.next() : DriveApp.createFolder("DENÚNCIAS");
+
 
     // Cria subpasta exclusiva por protocolo: [PROTOCOLO] - [BAIRRO] - [CATEGORIA]
     var protocolo = data.protocolo || ("OC-" + new Date().getFullYear() + "-0000");
@@ -776,10 +837,12 @@
     var nomeSubpasta = protocolo + " - " + bairro + " - " + categoria;
     var subPasta = pastaRaiz.createFolder(nomeSubpasta);
 
+
     // Monta o arquivo de texto completo
     var identificacao = data.anonimo
       ? "Envio Anônimo (Sigilo Cidadão)"
       : ((data.nome || "Não informado") + " | Contato: " + (data.contato || "Não informado"));
+
 
     var resumoTexto =
       "====================================================\n" +
@@ -796,7 +859,9 @@
       "RELATO DETALHADO:\n" + (data.relato || "") + "\n" +
       "====================================================";
 
+
     subPasta.createFile("Relato_" + protocolo + ".txt", resumoTexto);
+
 
     // Decodifica e salva todas as imagens enviadas dentro da subpasta
     var qtdFotos = 0;
@@ -809,6 +874,7 @@
       });
     }
 
+
     // Dispara e-mail de notificação para o e-mail de controle com o link da subpasta
     var assunto = "[Olho Cidadão] " + protocolo + " | " + categoria + " - " + bairro;
     var corpoEmail =
@@ -819,7 +885,9 @@
       subPasta.getUrl() + "\n\n" +
       "(Lembrete: certifique-se de que a pasta DENÚNCIAS de tabilcont@gmail.com está compartilhada de forma privada com cidadaoolho26@gmail.com.)";
 
+
     MailApp.sendEmail(emailControle, assunto, corpoEmail);
+
 
     return ContentService.createTextOutput(JSON.stringify({ status: "ok", protocolo: protocolo }))
       .setMimeType(ContentService.MimeType.JSON);
@@ -829,6 +897,7 @@
   }
 }</pre>
             </div>
+
 
             <!-- Ações do Modal -->
             <div class="flex flex-wrap justify-end gap-3 pt-2">
@@ -845,11 +914,13 @@
         </div>
     </div>
 
+
     <!-- ==================== NOTIFICAÇÃO TOAST CUSTOMIZADA (SEM ALERT) ==================== -->
     <div id="toastBox" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 bg-navy text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-emerald/40 flex items-center gap-3 max-w-sm pointer-events-none">
         <span class="w-2.5 h-2.5 rounded-full bg-emerald shrink-0"></span>
         <span id="toastMessage" class="text-sm font-medium">Ação concluída!</span>
     </div>
+
 
     <!-- ==================== JAVASCRIPT DA APLICAÇÃO ==================== -->
     <script>
@@ -866,13 +937,16 @@
          */
         const DEFAULT_APPS_SCRIPT_URL = "";
 
+
         // Constante de armazenamento local para testes administrativos sem editar o código
         const STORAGE_URL_KEY = "olhoCidadao_appsScriptUrl";
+
 
         // Estado em memória
         let fotosSelecionadas = [];
         let ultimoDossieTexto = "";
         let ultimoProtocolo = "";
+
 
         /**
          * Retorna a URL ativa do Google Apps Script:
@@ -886,6 +960,7 @@
             return DEFAULT_APPS_SCRIPT_URL.trim();
         }
 
+
         /**
          * Atualiza os indicadores visuais informando se a integração real está ativa ou em modo demonstração.
          */
@@ -896,6 +971,7 @@
             const formDot = document.getElementById("formStatusDot");
             const formLabel = document.getElementById("formStatusLabel");
             const demoBanner = document.getElementById("demoModeBanner");
+
 
             if (ativa) {
                 headerDot.className = "w-2 h-2 rounded-full bg-emerald";
@@ -910,6 +986,7 @@
             }
         }
 
+
         /**
          * Inicialização ao carregar o DOM.
          */
@@ -918,10 +995,12 @@
             const hoje = new Date().toISOString().split("T")[0];
             document.getElementById("dataOcorrido").value = hoje;
 
+
             // Preenche input do modal com a URL ativa
             document.getElementById("scriptUrlInput").value = obterUrlScriptAtiva();
             atualizarIndicadoresIntegracao();
         });
+
 
         /**
          * Controle do Menu Mobile.
@@ -932,6 +1011,7 @@
         mobileMenu.querySelectorAll("a").forEach(link => {
             link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
         });
+
 
         /**
          * Exibe notificação toast customizada (sem uso de alert).
@@ -947,6 +1027,7 @@
             }, 3800);
         }
 
+
         /**
          * Pré-seleciona o eixo clicado no formulário e faz rolagem suave.
          */
@@ -956,6 +1037,7 @@
             document.getElementById("formulario").scrollIntoView({ behavior: "smooth" });
             mostrarToast(`Categoria "${nomeCategoria}" selecionada.`);
         }
+
 
         /**
          * Toggle "Enviar de forma anônima": oculta e limpa a obrigatoriedade de Nome e Contato.
@@ -970,21 +1052,26 @@
             }
         });
 
+
         // ==================== UPLOAD & COMPRESSÃO VIA HTML5 CANVAS ====================
         const dropZone = document.getElementById("dropZone");
         const fotosInput = document.getElementById("fotosInput");
         const previewGrid = document.getElementById("previewGrid");
 
+
         dropZone.addEventListener("click", () => fotosInput.click());
+
 
         dropZone.addEventListener("dragover", (e) => {
             e.preventDefault();
             dropZone.classList.add("border-emerald", "bg-emerald/10");
         });
 
+
         dropZone.addEventListener("dragleave", () => {
             dropZone.classList.remove("border-emerald", "bg-emerald/10");
         });
+
 
         dropZone.addEventListener("drop", (e) => {
             e.preventDefault();
@@ -994,12 +1081,14 @@
             }
         });
 
+
         fotosInput.addEventListener("change", (e) => {
             if (e.target.files && e.target.files.length > 0) {
                 processarArquivosImagem(e.target.files);
                 fotosInput.value = "";
             }
         });
+
 
         /**
          * Comprime a imagem no navegador usando HTML5 Canvas:
@@ -1018,21 +1107,26 @@
                             let targetWidth = img.width;
                             let targetHeight = img.height;
 
+
                             if (targetWidth > MAX_WIDTH) {
                                 targetHeight = Math.round(img.height * (MAX_WIDTH / targetWidth));
                                 targetWidth = MAX_WIDTH;
                             }
 
+
                             const canvas = document.createElement("canvas");
                             canvas.width = targetWidth;
                             canvas.height = targetHeight;
 
+
                             const ctx = canvas.getContext("2d");
                             ctx.drawImage(img, 0, 0, targetWidth, targetHeight);
+
 
                             const dataUrl = canvas.toDataURL("image/jpeg", 0.8);
                             const base64Puro = dataUrl.split(",")[1];
                             const nomeBase = file.name.replace(/\.[^/.]+$/, "");
+
 
                             resolve({
                                 nome: `${nomeBase}.jpg`,
@@ -1052,12 +1146,14 @@
             });
         }
 
+
         async function processarArquivosImagem(fileList) {
             const arquivosValidos = Array.from(fileList).filter(f => f.type.startsWith("image/"));
             if (arquivosValidos.length === 0) {
                 mostrarToast("Por favor, selecione apenas arquivos de imagem.");
                 return;
             }
+
 
             for (const arquivo of arquivosValidos) {
                 try {
@@ -1070,12 +1166,14 @@
             renderizarMiniaturas();
         }
 
+
         function renderizarMiniaturas() {
             if (fotosSelecionadas.length === 0) {
                 previewGrid.classList.add("hidden");
                 previewGrid.innerHTML = "";
                 return;
             }
+
 
             previewGrid.classList.remove("hidden");
             previewGrid.innerHTML = fotosSelecionadas.map((foto, index) => `
@@ -1088,21 +1186,25 @@
             `).join("");
         }
 
+
         function removerFoto(index) {
             fotosSelecionadas.splice(index, 1);
             renderizarMiniaturas();
         }
+
 
         // ==================== SUBMISSÃO DO FORMULÁRIO ====================
         const demandaForm = document.getElementById("demandaForm");
         demandaForm.addEventListener("submit", async (e) => {
             e.preventDefault();
 
+
             const submitBtn = document.getElementById("submitBtn");
             const progressContainer = document.getElementById("progressContainer");
             const progressBar = document.getElementById("progressBar");
             const progressPercent = document.getElementById("progressPercent");
             const progressLabel = document.getElementById("progressLabel");
+
 
             // Captura dos dados
             const tipoManifestacao = document.getElementById("tipoManifestacao").value;
@@ -1115,15 +1217,18 @@
             const nome = anonimo ? "" : document.getElementById("cidadaoNome").value.trim();
             const contato = anonimo ? "" : document.getElementById("cidadaoContato").value.trim();
 
+
             // Geração do protocolo único OC-2026-XXXX
             const anoAtual = new Date().getFullYear();
             const codigoAleatorio = Math.floor(1000 + Math.random() * 9000);
             ultimoProtocolo = `OC-${anoAtual}-${codigoAleatorio}`;
 
+
             const dataBr = dataIso ? dataIso.split("-").reverse().join("/") : "Não informada";
             const identTexto = anonimo
                 ? "Envio Anônimo (Sigilo Cidadão)"
                 : `${nome || "Não informado"} | Contato: ${contato || "Não informado"}`;
+
 
             // Dossiê formatado pronto para Ouvidoria / Ministério Público
             ultimoDossieTexto =
@@ -1148,6 +1253,7 @@ Art. 5º, incisos XXXIII e XXXIV, e Art. 37 da Constituição
 Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
 ====================================================`;
 
+
             // Payload JSON com array arquivos (nome, tipo, base64 puro)
             const payload = {
                 protocolo: ultimoProtocolo,
@@ -1167,14 +1273,17 @@ Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
                 }))
             };
 
+
             // Feedback de envio
             submitBtn.disabled = true;
             submitBtn.classList.add("opacity-60", "cursor-not-allowed");
             progressContainer.classList.remove("hidden");
 
+
             let pct = 15;
             progressBar.style.width = `${pct}%`;
             progressPercent.textContent = `${pct}%`;
+
 
             const animacao = setInterval(() => {
                 if (pct < 85) {
@@ -1184,8 +1293,10 @@ Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
                 }
             }, 220);
 
+
             const urlAtiva = obterUrlScriptAtiva();
             const integracaoAtiva = urlAtiva.startsWith("https://script.google.com/");
+
 
             try {
                 if (integracaoAtiva) {
@@ -1203,10 +1314,12 @@ Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
                     await new Promise(resolve => setTimeout(resolve, 850));
                 }
 
+
                 clearInterval(animacao);
                 progressBar.style.width = "100%";
                 progressPercent.textContent = "100%";
                 progressLabel.textContent = "Concluído!";
+
 
                 setTimeout(() => {
                     demandaForm.classList.add("hidden");
@@ -1214,9 +1327,11 @@ Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
                     document.getElementById("protocoloValor").textContent = ultimoProtocolo;
                     document.getElementById("dossiePreview").textContent = ultimoDossieTexto;
 
+
                     const confirmacaoTitulo = document.getElementById("confirmacaoTitulo");
                     const confirmacaoStatus = document.getElementById("confirmacaoStatus");
                     const avisoDemo = document.getElementById("avisoDemoPosEnvio");
+
 
                     if (integracaoAtiva) {
                         confirmacaoTitulo.textContent = "Demanda Enviada com Sucesso!";
@@ -1228,9 +1343,11 @@ Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
                         avisoDemo.classList.remove("hidden");
                     }
 
+
                     document.getElementById("confirmacaoCard").classList.remove("hidden");
                     mostrarToast(`Protocolo ${ultimoProtocolo} gerado!`);
                 }, 350);
+
 
             } catch (err) {
                 clearInterval(animacao);
@@ -1241,7 +1358,9 @@ Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
             }
         });
 
+
         // ==================== UTILITÁRIOS DE CLIPBOARD, RESET E MODAL ====================
+
 
         /**
          * Copia texto para a área de transferência utilizando textarea + execCommand('copy')
@@ -1264,14 +1383,17 @@ Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
             document.body.removeChild(temp);
         }
 
+
         function copiarDossie() {
             copiarTextoSeguro(ultimoDossieTexto, "Dossiê copiado! Pronto para colar na Ouvidoria ou MP.");
         }
+
 
         function copiarAppsScript() {
             const scriptTexto = document.getElementById("appsScriptCode").textContent;
             copiarTextoSeguro(scriptTexto, "Google Apps Script copiado!");
         }
+
 
         function novaDemanda() {
             demandaForm.reset();
@@ -1279,12 +1401,15 @@ Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
             renderizarMiniaturas();
             identificacaoWrapper.classList.remove("hidden");
 
+
             const hoje = new Date().toISOString().split("T")[0];
             document.getElementById("dataOcorrido").value = hoje;
+
 
             const submitBtn = document.getElementById("submitBtn");
             submitBtn.disabled = false;
             submitBtn.classList.remove("opacity-60", "cursor-not-allowed");
+
 
             document.getElementById("progressContainer").classList.add("hidden");
             document.getElementById("progressBar").style.width = "0%";
@@ -1293,9 +1418,11 @@ Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
             atualizarIndicadoresIntegracao();
         }
 
+
         function toggleConfigModal() {
             document.getElementById("configModal").classList.toggle("hidden");
         }
+
 
         function salvarUrlConfig() {
             const valor = document.getElementById("scriptUrlInput").value.trim();
@@ -1308,6 +1435,7 @@ Federal, além da Lei de Acesso à Informação (Lei 12.527/2011).
             toggleConfigModal();
             mostrarToast(valor ? "URL salva! Integração ativada neste navegador." : "Modo demonstração ativado.");
         }
+
 
         function limparUrlLocal() {
             localStorage.removeItem(STORAGE_URL_KEY);
